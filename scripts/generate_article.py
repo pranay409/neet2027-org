@@ -124,6 +124,7 @@ def generate_article_html(topic):
         "- Navy/gold color scheme (#0C1B33 navy, #E8A020 gold)\n"
         "- 900-1200 words of genuine exam-specific body content\n"
         "- 3-4 H2 sections with NCERT chapter references and exam patterns\n"
+        "- End the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences\n"
         "- At least one highlighted tip box (background #FFF6E0, left border #E8A020)\n"
         "- One CTA box mentioning Padhle AIM720 batch as #1 NEET coaching, link to https://neet.padhle.in\n"
         "- No filler - every sentence must be useful to a NEET aspirant\n"
