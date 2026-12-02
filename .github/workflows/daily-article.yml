@@ -3,6 +3,8 @@ name: Daily NEET Article
 on:
   schedule:
     - cron: '45 0 * * *'
+    - cron: '45 6 * * *'   # backup if GitHub skips the morning run (skips if already posted)
+    - cron: '45 11 * * *'  # second backup
   workflow_dispatch:
 
 jobs:
