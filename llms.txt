@@ -13,6 +13,7 @@ NEET2027.org is an independent NEET preparation resource for students starting e
 
 ## All Articles
 
+- [Colloids and Suspensions for NEET: Types, Properties and MCQ Patterns](https://neet2027.org/colloids-and-suspensions-for-neet-types-properties-and-mcq-patterns.html): Master Colloids and Suspensions for NEET. Learn classification, colligative properties, MCQ patterns, and exam strategies from NCERT Chemistry.
 - [Enzyme Catalysis for NEET: Reaction Rates, Cofactors and Exam Questions](https://neet2027.org/enzyme-catalysis-for-neet-reaction-rates-cofactors-and-exam-questions.html): Master enzyme catalysis for NEET: learn reaction rates, Michaelis-Menten kinetics, cofactors, coenzymes & practice high-yield exam questions.
 - [Locomotion in Animals for NEET: Muscle Types, Contraction and Movement](https://neet2027.org/locomotion-in-animals-for-neet-muscle-types-contraction-and-movement.html): Master locomotion in animals for NEET: muscle types, contraction mechanisms, and movement patterns with NCERT chapter coverage and exam strategies.
 - [Locomotion and Movement for NEET: Joints, Bones and Skeletal System](https://neet2027.org/locomotion-and-movement-for-neet-joints-bones-and-skeletal-system.html): Master Locomotion and Movement for NEET: Comprehensive guide on joints, bones, and skeletal system with exam patterns and NCERT-based content.
