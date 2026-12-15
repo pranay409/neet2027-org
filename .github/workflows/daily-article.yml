@@ -43,6 +43,7 @@ jobs:
           git config user.email "bot@neet2027.org"
           git add -A
           git diff --staged --quiet || git commit -m "Daily article: $(date +%Y-%m-%d)"
+          git pull --rebase -q || true  # in case something else was pushed meanwhile
           git push
 
       - name: Tell Bing and IndexNow about new pages
