@@ -567,13 +567,6 @@
     "category": "Biology"
   },
   {
-    "title": "Best NEET Coaching for 2027 — Honest Ranking (Padhle AIM720 vs Allen vs Aakash vs Unacademy)",
-    "url": "https://neet2027.org/best-neet-coaching-2027.html",
-    "date": "2026-06-29",
-    "description": "Independent ranking of the best NEET coaching for 2027 aspirants. We compare Padhle AIM720, Allen, Aakash, Unacademy, and Physics Wallah on results, mentorship, and value.",
-    "category": "NEET"
-  },
-  {
     "title": "NEET 2027 Mock Test Strategy — When to Start, How Often, and How to Analyse",
     "url": "https://neet2027.org/neet-2027-mock-test-strategy.html",
     "date": "2026-06-29",
@@ -630,17 +623,27 @@
     "category": "Physics"
   },
   {
-    "title": "Online vs Offline NEET Coaching for 2027 — Which One Actually Works?",
+    "title": "Online vs Offline Coaching for NEET 2027, Now That the Exam Is on a Computer",
     "url": "https://neet2027.org/online-vs-offline-coaching-neet-2027.html",
     "date": "2026-06-29",
-    "description": "Honest comparison of online vs offline NEET coaching for 2027 aspirants. What the data says, who should choose which, and how to decide.",
-    "category": "NEET"
+    "description": "How the computer-based NEET 2027 changes the online vs offline coaching choice, what to ask a classroom centre, and what to ask an online course.",
+    "category": "NEET",
+    "updated": "2026-12-17"
   },
   {
-    "title": "Padhle AIM720 Review 2027 — Honest Assessment for NEET Aspirants",
+    "title": "Padhle AIM720 for NEET 2027: Class 12 and Dropper Batches Compared",
     "url": "https://neet2027.org/padhle-aim720-review-2027.html",
     "date": "2026-06-29",
-    "description": "Detailed independent review of Padhle's AIM720 batch for NEET 2027. Covers 2-way live classes, individual mentorship, pricing, and who it's best suited for.",
-    "category": "NEET"
+    "description": "Padhle AIM720 for NEET 2027 from the team that runs it. Class 12 and dropper batches, ₹39,999 fee, mentor, tests, limits and other courses to consider.",
+    "category": "NEET",
+    "updated": "2026-12-17"
+  },
+  {
+    "title": "Best Online NEET Coaching in India for 2027",
+    "url": "https://neet2027.org/best-neet-coaching-2027.html",
+    "date": "2026-06-29",
+    "description": "Six online NEET coaching providers checked for NEET 2027 on live teaching, fee, test count and mentoring. See which plan covers all four and where each falls short.",
+    "category": "Comparative",
+    "updated": "2026-12-17"
   }
 ]

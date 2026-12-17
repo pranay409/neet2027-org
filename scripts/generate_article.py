@@ -128,7 +128,7 @@ def generate_article_html(topic):
         "- End the article body with an H2 'Frequently Asked Questions' section: 4-5 real student questions as H3 headings ending in '?', each followed by one <p> answer of 2-3 sentences\n"
         "- Include exactly one summary table in the body (an HTML <table> with a <thead> header row and 3-6 rows), e.g. key terms vs meaning, formula vs use, or common mistake vs fix; style it inline: border-collapse:collapse; width:100%; cells with padding:8px and border:1px solid #ddd. Only facts you are sure of. If you add any <img>, give it a descriptive alt text\n"
         "- At least one highlighted tip box (background #FFF6E0, left border #E8A020)\n"
-        "- One CTA box mentioning Padhle AIM720 batch as #1 NEET coaching, link to https://neet.padhle.in\n"
+        "- One CTA box about the Padhle AIM720 batch, link to https://neet.padhle.in. Padhle runs this website, so call it 'our own course'. Never call it #1, best, top or recommended, never call the site independent, and do not state a fee, a refund promise or student results\n"
         "- No filler - every sentence must be useful to a NEET aspirant\n"
         "- Return ONLY the complete HTML, no markdown fences, no explanation"
     )
