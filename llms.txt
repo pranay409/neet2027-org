@@ -13,6 +13,7 @@ NEET2027.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [General Properties of Transition Elements for NEET: Variable Oxidation States](https://neet2027.org/general-properties-of-transition-elements-for-neet-variable-oxidation.html): Master variable oxidation states in transition elements for NEET Chemistry. Learn why d-block elements show multiple oxidation states, exam patterns, and key concepts.
 - [Diffusion and Active Transport for NEET: Membrane Movement and MCQ Patterns](https://neet2027.org/diffusion-and-active-transport-for-neet-membrane-movement-and-mcq-patt.html): Master diffusion and active transport for NEET UG: membrane movement concepts, MCQ patterns, and exam strategy from NCERT.
 - [Seed Germination for NEET: Dormancy, Viability and Exam MCQs](https://neet2027.org/seed-germination-for-neet-dormancy-viability-and-exam-mcqs.html): Master seed germination, dormancy and viability for NEET. Learn NCERT concepts, MCQ patterns and exam strategies in 180 minutes.
 - [Excretion in Animals for NEET: Ammonia, Urea and Nitrogen Disposal](https://neet2027.org/excretion-in-animals-for-neet-ammonia-urea-and-nitrogen-disposal.html): Master excretion pathways, ammonia vs urea, nitrogen disposal for NEET UG. NCERT-aligned, exam-focused notes with multiple-choice strategy.
