@@ -83,6 +83,23 @@ def add_cta(html, domain):
     return html + box
 
 
+TOP_MARKER = "<!-- padhle-cta-top -->"
+
+
+def top_box(domain, line, button="See how AIM720 works"):
+    """Slim box near the top of a page (test started 24 Dec 2026 on 5 neet2027.org pages).
+    Its clicks carry utm_campaign=seo_cta_top so they can be told apart in the tracker."""
+    url = f"https://neet.padhle.in/?utm_source={domain}&utm_medium=blog&utm_campaign=seo_cta_top"
+    return (
+        TOP_MARKER
+        + '<div style="max-width:900px;margin:20px auto;padding:16px 20px;border-radius:12px;background:#FFF4EC;'
+        'border:1px solid #FFD2B0;color:#1F1F1F;box-sizing:border-box;font-size:16px;line-height:1.5">'
+        f'<p style="margin:0 0 12px;color:#1F1F1F">{line}</p>'
+        f'<a href="{url}" style="display:inline-block;background:#C2410C;color:#fff;padding:12px 20px;'
+        f'border-radius:10px;text-decoration:none;font-weight:600">{button}</a></div>\n'
+    )
+
+
 def sweep(root, domain):
     changed = 0
     for folder, dirs, files in os.walk(root):
