@@ -150,7 +150,7 @@
     </div>
     <div class="container">
         <h2>Introduction: Why Circular Motion Matters in NEET Physics</h2>
-        <p>Circular motion is a cornerstone topic in NEET Physics, appearing in the Motion in a Plane chapter from the NCERT syllabus. The exam tests your understanding of centripetal acceleration, centripetal force, and real-world applications like banking of roads and motion in vertical circles. With 45 Physics questions in 180 minutes total (one minute per question on average), you cannot afford to hesitate on circular motion problems. These questions typically require quick conceptual clarity and straightforward numerical calculations—no calculators allowed, so simplicity in problem setup is crucial.</p>
+        <p>Circular motion runs through several NCERT Class 11 chapters. Uniform circular motion and centripetal acceleration are in Motion in a Plane, banking of roads is in Laws of Motion, and the vertical circle is worked out with energy conservation in Work, Energy and Power. The NEET paper has 180 questions in 180 minutes, so you have about one minute per question and no calculator. A clean free-body diagram saves more time than any shortcut.</p>
         <p>The key to mastering this topic is recognizing recurring numerical patterns and understanding how to apply Newton's second law in the radial direction. NEET setters favour problems on vehicles on banked roads, objects moving in horizontal and vertical circles, and conical pendulums, where the interplay between gravitational and centripetal forces creates elegant relationships.</p>
 
         <h2>Core Concepts from Motion in a Plane (NCERT)</h2>
@@ -166,16 +166,16 @@
 
         <p>Angular velocity ω relates to period T and frequency f by ω = 2π/T = 2πf. If a problem gives time to complete one loop, convert it to ω or v immediately. For example, if an object completes a circle in 4 seconds, then T = 4, so ω = 2π/4 = π/2 rad/s.</p>
 
-        <h2>Banked Roads and Friction: Numerical Patterns in Motion in a Plane</h2>
+        <h2>Banked Roads and Friction: Numerical Patterns</h2>
         <p>Banking of roads is a classic NEET topic. When a vehicle moves on a horizontal curve, it needs centripetal force toward the centre. On a flat road, friction alone provides this; on a banked (tilted) road, the normal reaction's horizontal component assists friction. NCERT explains the geometry carefully: if the road is banked at angle θ to the horizontal, the normal reaction N makes angle θ with the vertical.</p>
-        <p>For a vehicle of mass m on a banked road with banking angle θ and radius of curvature r, resolve forces:</p>
+        <p>For a vehicle of mass m on a road banked at angle θ with radius of curvature r, friction f acts along the slope. When the vehicle is faster than the ideal speed, friction points down the slope:</p>
         <ul style="margin: 15px 0 15px 30px;">
-            <li>Vertically: N cos θ = mg (no vertical acceleration)</li>
-            <li>Horizontally (radial): N sin θ ± f = mv²/r (friction f acts tangent to the curve)</li>
+            <li>Vertically: N cos θ = mg + f sin θ</li>
+            <li>Horizontally (towards the centre): N sin θ + f cos θ = mv²/r</li>
         </ul>
-        <p>The ideal banking angle occurs when friction is not needed. At this angle, N sin θ = mv²/r and N cos θ = mg. Dividing these:</p>
+        <p>When the vehicle is slower than the ideal speed, friction points up the slope and the sign of f changes in both equations. The ideal banking angle is the case where friction is not needed (f = 0). At this angle, N sin θ = mv²/r and N cos θ = mg. Dividing these:</p>
         <p style="text-align: center; font-weight: 600; margin: 15px 0;">tan θ = v²/(rg)</p>
-        <p>This relationship is exam gold. If a road is banked at the ideal angle for speed v₀, and a vehicle travels faster or slower, friction must act. NEET frequently sets up scenarios where the ideal angle is compared to actual conditions, requiring students to decide whether friction acts up or down the slope.</p>
+        <p>Use this result only when friction is zero. If a vehicle goes faster than the ideal speed, friction acts down the slope. If it goes slower, friction acts up the slope. With friction at its limit (f = μN), the maximum safe speed is v²<sub>max</sub> = rg(tan θ + μ) / (1 − μ tan θ).</p>
 
         <table>
             <thead>
@@ -251,7 +251,7 @@
         <p>Centripetal force is a real force directed toward the centre of circular motion, required to change the velocity direction. Centrifugal force is a fictitious or pseudo-force that appears only in a rotating reference frame. NEET tests centripetal force; always use it in an inertial frame (the ground or lab frame). Never invoke centrifugal force in NEET problems unless explicitly told you are in a rotating frame, which is rare.</p>
 
         <h3>How do I solve a problem where friction coefficient is given on a banked road?</h3>
-        <p>Write separate equations for vertical and horizontal directions. Vertically, N cos θ = mg. Horizontally, the centripetal force N sin θ + f (or − f, depending on direction) equals mv²/r. Friction magnitude is at most μN. Solve N from the vertical equation, substitute into the horizontal equation, and determine the range of speeds at which the vehicle stays on the road without slipping. NEET may ask for maximum safe speed or minimum speed; check the question wording.</p>
+        <p>Friction acts along the slope, so it has both a horizontal and a vertical part. For the maximum safe speed, friction points down the slope: N cos θ = mg + μN sin θ and N sin θ + μN cos θ = mv²/r. Dividing gives v²max = rg(tan θ + μ) / (1 − μ tan θ). For the minimum speed, friction points up the slope and the sign of μ changes: v²min = rg(tan θ − μ) / (1 + μ tan θ).</p>
 
         <h3>Why is the minimum speed at the top of a vertical loop √(gr)?</h3>
         <p>At the top of the loop, both gravity and string tension pull toward the centre. For the object to maintain circular motion, the centripetal force must be mv²/r. If the string is about to become slack (tension = 0), gravity alone must provide this centripetal force: mg = mv²/r, so v = √(gr). Below this speed, the object would fall inward and cannot complete the circle. This is the limiting condition NEET tests.</p>
