@@ -13,6 +13,7 @@ NEET2027.org is run by Padhle (https://padhle.in), an online coaching company. I
 
 ## All Articles
 
+- [Gravitational Potential and Escape Velocity for NEET: Numericals and MCQs](https://neet2027.org/gravitational-potential-and-escape-velocity-for-neet-numericals-and-mc.html): Master gravitational potential and escape velocity for NEET with solved numericals, MCQs and exam patterns from Newton's Laws of Motion chapter.
 - [Transition Metals and Variable Oxidation States for NEET: SCN, MnO4 MCQs](https://neet2027.org/transition-metals-and-variable-oxidation-states-for-neet-scn-mno4-mcqs.html): Master transition metals, variable oxidation states, SCN and MnO4 complexes with MCQs. NEET Chemistry revision guide with redox patterns.
 - [Alkyl Halides for NEET: Nucleophilic Substitution and Elimination Reactions](https://neet2027.org/alkyl-halides-for-neet-nucleophilic-substitution-and-elimination-react.html): Master alkyl halides for NEET: nucleophilic substitution (SN1/SN2), elimination (E1/E2), and reaction mechanisms with exam-focused strategies.
 - [Thermochemistry for NEET: Enthalpy, Heat of Reaction and Numericals](https://neet2027.org/thermochemistry-for-neet-enthalpy-heat-of-reaction-and-numericals.html): Master thermochemistry for NEET: learn enthalpy, heat of reaction, Hess's law and solve one-minute numericals with clean calculations.
